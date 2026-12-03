@@ -49,11 +49,12 @@ I prioritize designing clean, type-safe API gateways and data layers. To deliver
 
 <br>
 
-### 🪙 **SpendGrid – Decoupled Expense Ecosystem**
-* **Overview:** A financial tracking ecosystem built on a compiled, modular backend architecture to support intense cross-origin data mutations.
-* **Key Architecture:** Built a domain-driven Go REST API with custom 16KB header buffers, integrated serverless GORM connection pooling with Neon PostgreSQL, and implemented strict secure cross-site session handshakes.
-* **Tech Stack:** `Go (Golang)`, `Fiber v2`, `GORM`, `Neon PostgreSQL`, `Next.js (App Router)`
-* 🔗 **Backend API:** [spendgrid-2.onrender.com](https://spendgrid-2.onrender.com) | **Frontend:** [spend-grid-lovat.vercel.app](https://spend-grid-lovat.vercel.app)
+### 🪙 **SpendGrid – Expense Tracking Application**
+* **Overview:** A full-stack expense tracking application with a layered Go backend, PostgreSQL persistence, cookie-based authentication, expense management, category filtering, and spending analytics.
+* **Backend architecture:** Go REST API built with Fiber v3, organized into handlers, services, repositories, models, middleware, and validators. PostgreSQL access uses pgx/v5 and pgxpool; authentication uses JWTs in HTTP-only cookies and bcrypt password hashing.
+* **Frontend:** React 19 single-page application built with Vite 6, React Router 7, and Tailwind CSS 4. Axios handles API requests with credentialed cookies; Lucide React provides icons.
+* **Tech Stack:** `Go 1.27.4`, `Fiber v3.7.0`, `PostgreSQL`, `pgx v5.13.0`, `JWT v5.3.1`, `bcrypt (x/crypto v0.59.0)`, `React 19.0.0`, `Vite 6.1.0`, `React Router 7.1.5`, `Tailwind CSS 4.0.9`, `Axios 1.7.9`, `lucide-react 0.469.0`
+* 🔗 **Backend API:** [spendgrid.onrender.com](https://spendgrid.onrender.com) | **Frontend:** [spendgridv2.vercel.app](https://spendgridv2.vercel.app) | **Swagger:** [API Documentation](https://spendgrid.onrender.com/api/v2/docs/)
 
 ---
 
