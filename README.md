@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0f172a,45:312e81,100:0ea5e9&text=SHIVRAJSINH%20MAHARAUL&fontColor=ffffff&fontSize=38&fontAlignY=38&desc=Backend%20Developer%20%7C%20Go%20%7C%20Computer%20Science&descAlignY=60&descSize=16" width="100%" alt="Profile banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0f172a,45:312e81,100:0ea5e9&text=SHIVRAJSINH%20MAHARAUL&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=Backend%20Developer%20%7C%20Go%20%7C%20Computer%20Science&descAlignY=60&descSize=16" width="100%" alt="Profile banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=850&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+backend+systems+with+Go;Designing+APIs+and+database-driven+apps;Learning+by+building%2C+breaking+and+improving;Backend+first.+Always+curious." alt="Animated introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=850&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+backend+systems+with+Go;Designing+APIs+and+database-driven+apps;Learning+by+building%2C+breaking+and+improving;Backend+first.+Always+curious." alt="Animated introduction" />
 
 <p>
   <a href="https://github.com/Shivraj1712"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
@@ -112,20 +112,25 @@ A full-stack expense management application with a structured Go backend and Pos
 
 <h2 align="center">🏗️ How I think about backend architecture</h2>
 
-For backend applications, I like keeping responsibilities separated so each layer has a clear job.
+<p align="center">
+  <strong>CLIENTS</strong> &nbsp; → &nbsp; <strong>API LAYER</strong> &nbsp; → &nbsp; <strong>APPLICATION & BUSINESS LOGIC</strong> &nbsp; → &nbsp; <strong>DATA ACCESS & INTEGRATIONS</strong>
+</p>
 
-```mermaid
-flowchart TD
-    A[Client / Frontend] --> B[HTTP API]
-    B --> C[Middleware]
-    C --> D[Handler / Controller]
-    D --> E[Service Layer]
-    E --> F[Repository Layer]
-    F --> G[(PostgreSQL)]
-    E <--> H[(Redis Cache)]
-```
+<div align="center">
 
-<sub>Conceptual layered-backend view — not a claim that every project currently implements every component shown.</sub>
+| Entry points | Application core | Adapters & infrastructure |
+|:--:|:--:|:--:|
+| Web · Mobile · External clients | Handlers · Services · Domain logic | Repositories · Cache · External APIs |
+
+<br/>
+
+<strong>Data and infrastructure can evolve independently:</strong>
+
+`Relational databases` &nbsp; · &nbsp; `NoSQL databases` &nbsp; · &nbsp; `Caches` &nbsp; · &nbsp; `Object storage` &nbsp; · &nbsp; `External services`
+
+</div>
+
+<sub>A general architectural mental model, not a fixed diagram for every project. The actual components and storage technologies depend on each system's requirements.</sub>
 
 ---
 
@@ -133,12 +138,10 @@ flowchart TD
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Shivraj1712&theme=tokyonight" alt="GitHub contribution summary" />
-
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Shivraj1712&theme=tokyonight" alt="GitHub statistics" />
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Shivraj1712&theme=tokyonight" alt="Most committed languages" />
 
-<img width="100%" src="https://ghchart.rshah.org/0ea5e9/Shivraj1712" alt="GitHub yearly contribution heatmap" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Shivraj1712&theme=github_dark" alt="GitHub contribution activity graph" />
 
 <img width="49%" src="https://streak-stats.demolab.com?user=Shivraj1712&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
