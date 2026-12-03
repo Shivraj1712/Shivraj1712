@@ -42,14 +42,41 @@ I value readable code, clear application boundaries, data integrity, and solutio
 **Databases:** PostgreSQL, pgx/pgxpool, Redis, GORM, transactions  
 **Authentication & security:** JWT, HTTP-only cookies, refresh tokens, bcrypt, Google OAuth  
 **Programming:** Go, C++, JavaScript fundamentals  
-**Frontend familiarity:** React integration, API consumption, basic UI collaboration  
+**Frontend familiarity:** React integration, API consumption, frontend-backend integration  
 **Foundations:** Data structures and algorithms, object-oriented programming, database management
 
 ---
 
-## Selected project
+## Selected projects
 
-### 01 · SpendGrid
+### 02 · Lattice
+**Collaborative Project Showcase Platform**
+
+Lattice is a platform where developers can create accounts, publish projects, and discover work shared by other developers. The current implementation is **Version 1**. A Version 2 upgrade is planned, with a focus on expanding features, improving code quality, and strengthening the overall architecture.
+
+**My engineering focus**
+- Backend architecture and REST API development.
+- Local authentication with bcrypt and Google OAuth using Goth.
+- PostgreSQL and Redis integration.
+- Backend/frontend integration and deployment.
+- Preparing for a broader code-quality and architecture upgrade in V2.
+
+**Collaboration:** Co-engineered with [Nikunj](https://github.com/Nikunj-1812/), who led frontend UI/UX development while I focused on backend architecture, APIs, and deployment.
+
+**Current V1 technology stack**
+
+Go · Fiber v2 · GORM · PostgreSQL · Redis · Next.js · React · TypeScript · Google OAuth · Cloudinary
+
+<div align="center">
+
+[![Live Platform](https://img.shields.io/badge/V1_LIVE_PLATFORM-Visit-238636?style=for-the-badge&logo=vercel&logoColor=white)](https://latticegoproject.vercel.app/)
+[![API Docs](https://img.shields.io/badge/API_DOCUMENTATION-Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)](https://lattice-xd9g.onrender.com/swagger/)
+
+</div>
+
+---
+
+### 03 · SpendGrid
 **Personal Finance & Expense Management Platform**
 
 A full-stack expense management application built around a structured Go backend and PostgreSQL database.
