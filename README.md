@@ -4,7 +4,7 @@
 
 ### Backend-Focused Software Developer · Go · Computer Science
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=650&lines=Designing+reliable+backend+systems;Building+clean+and+maintainable+APIs;Working+with+Go+%7C+PostgreSQL+%7C+Redis;Turning+ideas+into+working+software" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=650&lines=Designing+reliable+backend+systems;Building+clean+and+maintainable+APIs;Working+with+Go+%7C+PostgreSQL+%7C+Redis;Focused+on+backend+engineering" alt="Typing animation" />
 
 <p>
   <a href="https://github.com/Shivraj1712"><img src="https://img.shields.io/badge/GitHub-Shivraj1712-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
@@ -20,7 +20,9 @@
 
 I am a Computer Science student focused on **backend engineering and practical software development**. I enjoy designing APIs, structuring application logic, working with relational databases, and understanding the engineering decisions behind reliable software.
 
-My primary stack is **Go and PostgreSQL**, supported by experience with authentication, caching, frontend integration, and deployment. I value readable code, clear boundaries between application layers, data integrity, and solutions that are maintainable beyond the initial implementation.
+My primary focus is **Go, PostgreSQL, API development, and backend architecture**. I also have experience integrating frontend applications with backend services, while continuing to strengthen my skills across the software development stack.
+
+I value readable code, clear application boundaries, data integrity, and solutions that are maintainable beyond the initial implementation.
 
 ---
 
@@ -28,67 +30,47 @@ My primary stack is **Go and PostgreSQL**, supported by experience with authenti
 
 <div align="center">
 
-### Languages
-<img src="https://skillicons.dev/icons?i=go,cpp,js,ts&perline=8" alt="Go, C++, JavaScript and TypeScript" />
+### Core technologies
+<img src="https://skillicons.dev/icons?i=go,cpp,postgres,redis&perline=8" alt="Go, C++, PostgreSQL and Redis" />
 
-### Backend and data
-<img src="https://skillicons.dev/icons?i=postgres,redis,docker,postman&perline=8" alt="PostgreSQL, Redis, Docker and Postman" />
-
-### Frontend and tools
-<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,git,github,vercel&perline=8" alt="React, Next.js, Vite, Tailwind, Git, GitHub and Vercel" />
+### Development tools
+<img src="https://skillicons.dev/icons?i=docker,git,github,postman,linux&perline=8" alt="Docker, Git, GitHub, Postman and Linux" />
 
 </div>
 
-**Backend:** Go, Fiber v2/v3, REST API design, layered architecture, middleware, validation  
-**Data:** PostgreSQL, pgx/pgxpool, Redis, GORM, transactions  
-**Security:** JWT, HTTP-only cookies, refresh tokens, bcrypt, Google OAuth  
-**Frontend:** React, Next.js, JavaScript, TypeScript, Tailwind CSS, Axios  
-**Foundations:** C++, data structures and algorithms, object-oriented programming
+**Backend engineering:** Go, Fiber v2/v3, REST API design, layered architecture, middleware, request validation  
+**Databases:** PostgreSQL, pgx/pgxpool, Redis, GORM, transactions  
+**Authentication & security:** JWT, HTTP-only cookies, refresh tokens, bcrypt, Google OAuth  
+**Programming:** Go, C++, JavaScript fundamentals  
+**Frontend familiarity:** React integration, API consumption, basic UI collaboration  
+**Foundations:** Data structures and algorithms, object-oriented programming, database management
 
 ---
 
-## Selected work
+## Selected project
 
 ### 01 · SpendGrid
-**Personal Finance & Expense Management**
+**Personal Finance & Expense Management Platform**
 
-A full-stack expense management application built around a structured Go backend and PostgreSQL.
+A full-stack expense management application built around a structured Go backend and PostgreSQL database.
 
+**Backend engineering**
 - Organized backend code into handlers, services, repositories, models, and validators.
 - Built REST APIs with Go and Fiber v3.
 - Integrated PostgreSQL through pgx and connection pooling.
 - Implemented JWT authentication with HTTP-only cookies and a refresh-token flow.
 - Added password hashing, request validation, expense management, filtering, and search.
-- Connected a React frontend to the backend API.
+- Integrated the backend API with a React-based frontend.
 
-**Stack:** Go · Fiber v3 · PostgreSQL · pgx · JWT · bcrypt · React · Vite · Tailwind CSS
+**Technology stack**
+
+Go · Fiber v3 · PostgreSQL · pgx · JWT · bcrypt · React · Vite
 
 <div align="center">
 
 [![Live App](https://img.shields.io/badge/LIVE_APPLICATION-Visit-238636?style=for-the-badge&logo=vercel&logoColor=white)](https://spendgridv2.vercel.app/)
 [![Source](https://img.shields.io/badge/SOURCE_CODE-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Shivraj1712/SpendGrid)
 [![API Docs](https://img.shields.io/badge/API_DOCUMENTATION-Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)](https://spendgrid.onrender.com/api/v2/docs/)
-
-</div>
-
-### 02 · Lattice
-**Collaborative Project Showcase Platform**
-
-A platform for developers to create accounts, publish projects, and discover work shared by others.
-
-- Worked on backend architecture and REST API development.
-- Implemented local authentication with bcrypt and Google OAuth using Goth.
-- Integrated PostgreSQL and Redis.
-- Contributed to full-stack integration and deployment.
-
-**Collaboration:** Co-engineered with [Nikunj](https://github.com/Nikunj-1812/), who led frontend UI/UX development while I focused on backend architecture, APIs, and deployment.
-
-**Stack:** Go · Fiber v2 · GORM · PostgreSQL · Redis · Next.js · React · TypeScript · Google OAuth
-
-<div align="center">
-
-[![Live Platform](https://img.shields.io/badge/LIVE_PLATFORM-Visit-238636?style=for-the-badge&logo=vercel&logoColor=white)](https://latticegoproject.vercel.app/)
-[![API Docs](https://img.shields.io/badge/API_DOCUMENTATION-Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)](https://lattice-xd9g.onrender.com/swagger/)
 
 </div>
 
@@ -114,7 +96,7 @@ A platform for developers to create accounts, publish projects, and discover wor
 
 </div>
 
-I removed the broken third-party statistics cards rather than leave unreliable images in the profile. GitHub's own profile page remains the source for contribution activity and repository language breakdowns.
+I keep this profile focused on my current backend interests and selected work. Visit my GitHub profile to explore repositories and contribution activity.
 
 ---
 
