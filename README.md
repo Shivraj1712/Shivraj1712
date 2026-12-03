@@ -1,142 +1,180 @@
 <div align="center">
 
-# SHIVRAJSINH MAHARAUL
+<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0f172a,45:312e81,100:0ea5e9&text=SHIVRAJSINH%20MAHARAUL&fontColor=ffffff&fontSize=38&fontAlignY=38&desc=Backend%20Developer%20%7C%20Go%20%7C%20Computer%20Science&descAlignY=60&descSize=16" width="100%" alt="Profile banner" />
 
-### Backend-Focused Software Developer · Go · Computer Science
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=650&lines=Designing+reliable+backend+systems;Building+clean+and+maintainable+APIs;Working+with+Go+%7C+PostgreSQL+%7C+Redis;Focused+on+backend+engineering" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=850&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+backend+systems+with+Go;Designing+APIs+and+database-driven+apps;Learning+by+building%2C+breaking+and+improving;Backend+first.+Always+curious." alt="Animated introduction" />
 
 <p>
-  <a href="https://github.com/Shivraj1712"><img src="https://img.shields.io/badge/GitHub-Shivraj1712-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/shivrajsinh-maharaul-677379321/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
-  <a href="https://shivrajportfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-222222?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://github.com/Shivraj1712"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/shivrajsinh-maharaul-677379321/"><img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
+  <a href="https://shivrajportfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 </p>
+
+<img src="https://komarev.com/ghpvc/?username=Shivraj1712&style=flat-square&color=0ea5e9&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
 
 ---
 
-## About
+<h2 align="center">⚡ A little about me</h2>
 
-I am a Computer Science student focused on **backend engineering and practical software development**. I enjoy designing APIs, structuring application logic, working with relational databases, and understanding the engineering decisions behind reliable software.
+I'm a Computer Science student focused on **backend engineering**. I enjoy turning requirements into APIs, designing the data layer behind applications, and understanding what makes software secure, reliable, and maintainable.
 
-My primary focus is **Go, PostgreSQL, API development, and backend architecture**. I also have experience integrating frontend applications with backend services, while continuing to strengthen my skills across the software development stack.
-
-I value readable code, clear application boundaries, data integrity, and solutions that are maintainable beyond the initial implementation.
+- 🔭 Currently building and improving backend-focused projects
+- 🧠 Main interests: **Go, PostgreSQL, API design, authentication, and system architecture**
+- 🧩 I enjoy understanding how things work under the hood
+- 🌱 Improving my skills in database engineering, code quality, and problem solving
+- 🎯 Long-term direction: become a strong backend engineer who can design and own complete systems
 
 ---
 
-## Technical toolkit
+<h2 align="center">🧰 My tech toolbox</h2>
 
 <div align="center">
 
-### Core technologies
-<img src="https://skillicons.dev/icons?i=go,cpp,postgres,redis&perline=8" alt="Go, C++, PostgreSQL and Redis" />
+<h3>Core languages & backend</h3>
+<img src="https://skillicons.dev/icons?i=go,cpp,postgres,redis&theme=dark" alt="Go, C++, PostgreSQL and Redis" />
 
-### Development tools
-<img src="https://skillicons.dev/icons?i=docker,git,github,postman,linux&perline=8" alt="Docker, Git, GitHub, Postman and Linux" />
+<h3>Tools & workflow</h3>
+<img src="https://skillicons.dev/icons?i=docker,git,github,postman,linux,vscode&theme=dark" alt="Docker, Git, GitHub, Postman, Linux and VS Code" />
 
 </div>
 
-**Backend engineering:** Go, Fiber v2/v3, REST API design, layered architecture, middleware, request validation  
-**Databases:** PostgreSQL, pgx/pgxpool, Redis, GORM, transactions  
-**Authentication & security:** JWT, HTTP-only cookies, refresh tokens, bcrypt, Google OAuth  
-**Programming:** Go, C++, JavaScript fundamentals  
-**Frontend familiarity:** React integration, API consumption, frontend-backend integration  
-**Foundations:** Data structures and algorithms, object-oriented programming, database management
+| Area | Tools and concepts |
+|:--|:--|
+| **Backend** | Go, Fiber v2/v3, REST APIs, layered architecture, middleware, validation |
+| **Data** | PostgreSQL, pgx/pgxpool, Redis, GORM, transactions |
+| **Security** | JWT, HTTP-only cookies, refresh tokens, bcrypt, Google OAuth |
+| **Frontend integration** | React API integration, Axios, basic UI collaboration |
+| **CS foundations** | C++, data structures & algorithms, OOP, DBMS |
 
 ---
 
-## Selected projects
+<h2 align="center">🚀 Projects I'm building</h2>
 
-### 02 · Lattice
-**Collaborative Project Showcase Platform**
+<h3>🥈 #2 — Lattice</h3>
 
-Lattice is a platform where developers can create accounts, publish projects, and discover work shared by other developers. The current implementation is **Version 1**. A Version 2 upgrade is planned, with a focus on expanding features, improving code quality, and strengthening the overall architecture.
+**Collaborative Project Showcase Platform · V1**
 
-**My engineering focus**
-- Backend architecture and REST API development.
-- Local authentication with bcrypt and Google OAuth using Goth.
-- PostgreSQL and Redis integration.
-- Backend/frontend integration and deployment.
-- Preparing for a broader code-quality and architecture upgrade in V2.
+A platform where developers can create accounts, publish projects, and discover work shared by others. The current version is V1; I'm planning a V2 upgrade focused on additional features, stronger architecture, and a meaningful improvement in code quality.
+
+**My focus**
+- Backend architecture and REST API development
+- Local authentication with bcrypt and Google OAuth using Goth
+- PostgreSQL and Redis integration
+- Backend/frontend integration and deployment
+- Preparing the backend for a deeper V2 engineering upgrade
+
+**V1 stack**
+
+<img src="https://skillicons.dev/icons?i=go,postgres,redis,gorm,nextjs,react,ts&theme=dark" alt="Lattice technology stack" />
+
+`Go` `Fiber v2` `GORM` `PostgreSQL` `Redis` `Next.js` `React` `TypeScript` `Goth` `Cloudinary`
 
 **Collaboration:** Co-engineered with [Nikunj](https://github.com/Nikunj-1812/), who led frontend UI/UX development while I focused on backend architecture, APIs, and deployment.
 
-**Current V1 technology stack**
-
-Go · Fiber v2 · GORM · PostgreSQL · Redis · Next.js · React · TypeScript · Google OAuth · Cloudinary
-
 <div align="center">
 
-[![Live Platform](https://img.shields.io/badge/V1_LIVE_PLATFORM-Visit-238636?style=for-the-badge&logo=vercel&logoColor=white)](https://latticegoproject.vercel.app/)
-[![API Docs](https://img.shields.io/badge/API_DOCUMENTATION-Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)](https://lattice-xd9g.onrender.com/swagger/)
+[![Lattice V1](https://img.shields.io/badge/OPEN_LATTICE_V1-16A34A?style=for-the-badge&logo=vercel&logoColor=white)](https://latticegoproject.vercel.app/)
+[![Lattice API](https://img.shields.io/badge/API_DOCS-Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)](https://lattice-xd9g.onrender.com/swagger/)
 
 </div>
 
----
+<h3>🥉 #3 — SpendGrid</h3>
 
-### 03 · SpendGrid
 **Personal Finance & Expense Management Platform**
 
-A full-stack expense management application built around a structured Go backend and PostgreSQL database.
+A full-stack expense management application with a structured Go backend and PostgreSQL database.
 
-**Backend engineering**
-- Organized backend code into handlers, services, repositories, models, and validators.
-- Built REST APIs with Go and Fiber v3.
-- Integrated PostgreSQL through pgx and connection pooling.
-- Implemented JWT authentication with HTTP-only cookies and a refresh-token flow.
-- Added password hashing, request validation, expense management, filtering, and search.
-- Integrated the backend API with a React-based frontend.
+**Backend highlights**
+- Handler–service–repository architecture
+- REST APIs built with Go and Fiber v3
+- PostgreSQL integration using pgx and connection pooling
+- JWT authentication with HTTP-only cookies and refresh-token flow
+- bcrypt password hashing and request validation
+- Expense management, filtering, search, and frontend API integration
 
-**Technology stack**
+**Stack**
 
-Go · Fiber v3 · PostgreSQL · pgx · JWT · bcrypt · React · Vite
+<img src="https://skillicons.dev/icons?i=go,postgres,react,vite&theme=dark" alt="SpendGrid technology stack" />
+
+`Go` `Fiber v3` `PostgreSQL` `pgx` `JWT` `bcrypt` `React` `Vite`
 
 <div align="center">
 
-[![Live App](https://img.shields.io/badge/LIVE_APPLICATION-Visit-238636?style=for-the-badge&logo=vercel&logoColor=white)](https://spendgridv2.vercel.app/)
-[![Source](https://img.shields.io/badge/SOURCE_CODE-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Shivraj1712/SpendGrid)
-[![API Docs](https://img.shields.io/badge/API_DOCUMENTATION-Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)](https://spendgrid.onrender.com/api/v2/docs/)
+[![SpendGrid App](https://img.shields.io/badge/OPEN_SPENDGRID-16A34A?style=for-the-badge&logo=vercel&logoColor=white)](https://spendgridv2.vercel.app/)
+[![SpendGrid Source](https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github)](https://github.com/Shivraj1712/SpendGrid)
+[![SpendGrid API](https://img.shields.io/badge/API_DOCS-Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)](https://spendgrid.onrender.com/api/v2/docs/)
 
 </div>
 
 ---
 
-## Current learning priorities
+<h2 align="center">🏗️ How I think about backend architecture</h2>
 
-| Area | Focus |
+For backend applications, I like keeping responsibilities separated so each layer has a clear job.
+
+```mermaid
+flowchart TD
+    A[Client / Frontend] --> B[HTTP API]
+    B --> C[Middleware]
+    C --> D[Handler / Controller]
+    D --> E[Service Layer]
+    E --> F[Repository Layer]
+    F --> G[(PostgreSQL)]
+    E <--> H[(Redis Cache)]
+```
+
+<sub>Conceptual layered-backend view — not a claim that every project currently implements every component shown.</sub>
+
+---
+
+<h2 align="center">📈 GitHub in motion</h2>
+
+<div align="center">
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Shivraj1712&theme=tokyonight" alt="GitHub contribution summary" />
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Shivraj1712&theme=tokyonight" alt="GitHub statistics" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Shivraj1712&theme=tokyonight" alt="Most committed languages" />
+
+<img width="80%" src="https://github-readme-activity-graph.vercel.app/graph?username=Shivraj1712&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph" />
+
+<img width="49%" src="https://streak-stats.demolab.com?user=Shivraj1712&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+</div>
+
+<sub>These cards are generated by external services and may occasionally be unavailable or delayed. Commit and contribution totals depend on GitHub's contribution attribution.</sub>
+
+---
+
+<h2 align="center">🧭 What I'm sharpening next</h2>
+
+<div align="center">
+
+| Backend craft | Engineering depth |
 |:--|:--|
-| Backend engineering | API design, application architecture, maintainability |
-| Database engineering | PostgreSQL, indexing, transactions, query optimization |
-| Problem solving | Data structures and algorithms in C++ |
-| Infrastructure | Docker, caching, deployment, production reliability |
-
----
-
-## GitHub
-
-<div align="center">
-
-[![GitHub Profile](https://img.shields.io/badge/VIEW_MY_GITHUB-181717?style=for-the-badge&logo=github)](https://github.com/Shivraj1712)
-[![Repositories](https://img.shields.io/badge/EXPLORE_REPOSITORIES-0969DA?style=for-the-badge&logo=github)](https://github.com/Shivraj1712?tab=repositories)
+| Cleaner architecture & maintainable code | PostgreSQL indexing & query optimization |
+| API security & robust error handling | Transactions & data consistency |
+| Testing & observability | Docker & deployment workflows |
+| Go internals & concurrency | DSA with C++ |
 
 </div>
 
-I keep this profile focused on my current backend interests and selected work. Visit my GitHub profile to explore repositories and contribution activity.
-
 ---
 
-## Connect
+<h2 align="center">🤝 Find me around the web</h2>
 
 <div align="center">
 
-<a href="mailto:Shivrajmaharaul688@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/shivrajsinh-maharaul-677379321/"><img src="https://img.shields.io/badge/LinkedIn-Shivrajsinh%20Maharaul-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
-<a href="https://shivrajportfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Website-222222?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="mailto:Shivrajmaharaul688@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/shivrajsinh-maharaul-677379321/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
+<a href="https://shivrajportfolio.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 
-<br/>
+<br/><br/>
 
-<sub>BUILDING WITH CLARITY · ENGINEERING WITH PURPOSE</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0ea5e9,50:312e81,100:0f172a" width="100%" alt="Footer banner" />
+
+<sub>CODE · LEARN · REFACTOR · REPEAT</sub>
 
 </div>
